@@ -8,7 +8,6 @@ namespace Practice11
     {
         public static void Main()
         {
-            Console.OutputEncoding = Encoding.UTF8;
             CultureInfo.CurrentCulture = CultureInfo.GetCultureInfo("ru-RU");
             Console.WriteLine("ПРАКТИЧЕСКАЯ №11 • ТРАНСПОРТНЫЙ ХАБ");
             Transport[] fleet = new Transport[4];
